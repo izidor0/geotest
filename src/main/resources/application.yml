@@ -1,0 +1,10 @@
+server:
+  port: 9012
+  
+person:
+  params:
+    salary:
+      initial: 1558.0
+      min: 1302.0
+      inc-percentage: 1.18
+      inc-plus: 500.0
